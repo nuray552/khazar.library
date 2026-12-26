@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html lang="az" xmlns:th="http://www.thymeleaf.org">
+<body>
+<header th:fragment="header" class="site-header">
+    <div class="brand"><img th:src="@{/images/logo.svg}" alt="Khazar Library loqosu"><span th:text="${siteName}">Khazar Library</span></div>
+    <nav><a th:href="@{/books}">Kitablar</a><a class="nav-button" th:href="@{/books/new}">Kitab əlavə et</a></nav>
+</header>
+<footer th:fragment="footer" class="site-footer">Khazar Library · Kitabxana meneceri</footer>
+</body>
+</html>

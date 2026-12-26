@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Home</title>
+</head>
+<body>
+<h1>Salam, <span th:text="${name}">Qonaq</span>!</h1>
+<p>Server vaxtı: <span th:text="${time}">00:00</span></p>
+
+<h3>Nömrəsiz siyahı</h3>
+<ul>
+    <li th:each="item : ${items}" th:text="${item}">item</li>
+</ul>
+
+<h3>Nömrəli siyahı</h3>
+<ol>
+    <li th:each="item : ${items}" th:text="${item}">item</li>
+</ol>
+</body>
+</html>

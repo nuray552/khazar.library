@@ -1,0 +1,4 @@
+<!DOCTYPE html>
+<html lang="az" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title th:text="${book.title} + ' · ' + ${siteName}">Kitab · Khazar Library</title><link rel="stylesheet" th:href="@{/css/style.css}"></head>
+<body><div class="page"><div th:replace="~{fragments/layout :: header}"></div><main class="panel detail"><a class="back" th:href="@{/books}">← Kitablara qayıt</a><p class="eyebrow" th:text="${siteName}">Khazar Library</p><h1 th:text="${book.title}">1984</h1><p class="lead" th:text="${book.author}">George Orwell</p><dl><dt>ISBN</dt><dd th:text="${book.isbn}">9780451524935</dd><dt>Səhifə sayı</dt><dd th:text="${book.pages}">328</dd><dt>Status</dt><dd th:text="${book.available ? 'Mövcuddur' : 'Verilib'}">Mövcuddur</dd></dl></main><div th:replace="~{fragments/layout :: footer}"></div></div></body></html>
